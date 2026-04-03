@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Career Dashboard</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<style>
+
+body{
+font-family:'Poppins',sans-serif;
+margin:0;
+background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+color:white;
+}
+
+/* NAVBAR */
+
+nav{
+display:flex;
+justify-content:space-between;
+padding:15px 40px;
+background:rgba(255,255,255,0.1);
+backdrop-filter:blur(10px);
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+font-weight:500;
+}
+
+nav a:hover{
+color:#00eaff;
+}
+
+/* DASHBOARD */
+
+.container{
+padding:40px;
+text-align:center;
+}
+
+.title{
+font-size:32px;
+margin-bottom:30px;
+}
+
+/* CARDS */
+
+.cards{
+display:flex;
+justify-content:center;
+gap:40px;
+flex-wrap:wrap;
+}
+
+.card{
+width:320px;
+padding:20px;
+border-radius:15px;
+background:rgba(255,255,255,0.1);
+backdrop-filter:blur(10px);
+box-shadow:0 8px 32px rgba(0,0,0,0.3);
+}
+
+canvas{
+width:220px !important;
+height:220px !important;
+margin:auto;
+}
+
+/* SKILLS */
+
+.skills{
+margin-top:40px;
+max-width:600px;
+margin-left:auto;
+margin-right:auto;
+}
+
+.skill{
+margin-bottom:20px;
+}
+
+.skill-name{
+display:flex;
+justify-content:space-between;
+margin-bottom:5px;
+}
+
+.progress{
+height:12px;
+background:#222;
+border-radius:10px;
+overflow:hidden;
+}
+
+.progress-bar{
+height:100%;
+background:linear-gradient(90deg,#00eaff,#6a00ff);
+width:0;
+transition:1s;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<div><b>Career Analyzer</b></div>
+
+<div>
+<a href="index.html">Home</a>
+<a href="analyzer.html">Analyzer</a>
+<a href="roadmap.html">Roadmap</a>
+<a href="learning.html">Learning</a>
+<a href="jobs.html">Jobs</a>
+<a href="about.html">About</a>
+</div>
+
+</nav>
+
+
+<div class="container">
+
+<h1 class="title">Career Skill Dashboard</h1>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>Missing Skills</h3>
+
+<canvas id="pieChart"></canvas>
+
+</div>
+
+
+<div class="card">
+
+<h3>Skill Analysis</h3>
+
+<canvas id="radarChart"></canvas>
+
+</div>
+
+</div>
+
+
+<div class="skills">
+
+<h2>Skill Gap Progress</h2>
+
+<div id="skillBars"></div>
+
+</div>
+
+</div>
+
+
+<script src="js/dashboard.js"></script>
+
+</body>
+
+</html>

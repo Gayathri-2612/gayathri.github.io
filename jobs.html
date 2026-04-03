@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Tech Careers | Career Guidance</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+font-family:'Inter',sans-serif;
+margin:0;
+background:#0f172a;
+color:#e2e8f0;
+}
+
+/* NAVBAR */
+nav{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:15px;
+padding:15px;
+background:#020617;
+border-bottom:1px solid #1e293b;
+}
+
+nav a{
+color:#e2e8f0;
+text-decoration:none;
+padding:8px 14px;
+border-radius:6px;
+}
+
+nav a:hover{
+background:#38bdf8;
+color:black;
+}
+
+/* HEADER */
+header{
+text-align:center;
+padding:40px 20px;
+}
+
+header h1{
+font-size:32px;
+margin:0;
+}
+
+header p{
+color:#94a3b8;
+}
+
+/* GRID */
+.container{
+max-width:1300px;
+margin:auto;
+padding:30px;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:20px;
+}
+
+/* CARD */
+.card{
+background:#020617;
+padding:22px;
+border-radius:12px;
+border:1px solid #1e293b;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-6px);
+border-color:#38bdf8;
+}
+
+/* TEXT */
+.title{
+font-size:20px;
+font-weight:600;
+margin-bottom:8px;
+}
+
+.salary{
+color:#38bdf8;
+margin-bottom:10px;
+}
+
+.skills{
+font-size:14px;
+color:#94a3b8;
+}
+
+.apply{
+display:inline-block;
+margin-top:12px;
+padding:8px 14px;
+background:#38bdf8;
+color:black;
+text-decoration:none;
+border-radius:6px;
+font-weight:600;
+}
+
+.apply:hover{
+background:#0ea5e9;
+}
+
+footer{
+text-align:center;
+padding:20px;
+color:#64748b;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+<a href="index.html">Home</a>
+<a href="analyzer.html">Analyzer</a>
+<a href="roadmap.html">Roadmap</a>
+<a href="dashboard.html">Dashboard</a>
+<a href="jobs.html">Jobs</a>
+<a href="courses.html">Learning</a>
+<a href="about.html">About</a>
+</nav>
+
+<header>
+<h1>Top Tech Careers in India</h1>
+<p>Explore skills, salaries and apply directly</p>
+</header>
+
+<div class="container" id="jobsContainer"></div>
+
+<footer>
+Career Guidance & Skill Gap Analyzer Project
+</footer>
+
+<script>
+
+/* JOB DATA (INDIA SALARY) */
+const jobs=[
+
+["Frontend Developer","₹4L - ₹12L / year","HTML CSS JavaScript React"],
+["Backend Developer","₹6L - ₹15L / year","Node.js Java APIs SQL"],
+["Full Stack Developer","₹8L - ₹20L / year","Frontend + Backend"],
+["Software Engineer","₹6L - ₹25L / year","Java Python DSA"],
+["Data Scientist","₹8L - ₹25L / year","Python ML Statistics"],
+["AI Engineer","₹10L - ₹30L / year","Deep Learning TensorFlow"],
+["Machine Learning Engineer","₹10L - ₹28L / year","ML Python"],
+["Cyber Security Analyst","₹6L - ₹18L / year","Ethical Hacking"],
+["Cloud Engineer","₹8L - ₹25L / year","AWS Azure"],
+["DevOps Engineer","₹8L - ₹22L / year","CI/CD Kubernetes"],
+["Mobile App Developer","₹4L - ₹15L / year","Flutter React Native"],
+["UI UX Designer","₹3L - ₹10L / year","Figma UX"],
+["QA Engineer","₹3L - ₹10L / year","Testing"],
+["Database Administrator","₹5L - ₹15L / year","SQL"],
+["Data Analyst","₹4L - ₹12L / year","Excel SQL"],
+["Business Analyst","₹5L - ₹14L / year","Analysis"],
+["Blockchain Developer","₹10L - ₹30L / year","Web3"],
+["Game Developer","₹4L - ₹12L / year","Unity"],
+["Network Engineer","₹5L - ₹14L / year","Networking"],
+["Cloud Security Engineer","₹10L - ₹30L / year","Cloud Security"]
+
+]
+
+/* DISPLAY JOBS */
+const container=document.getElementById("jobsContainer")
+
+jobs.forEach(job=>{
+
+let card=document.createElement("div")
+card.className="card"
+
+card.innerHTML=`
+
+<div class="title">${job[0]}</div>
+
+<div class="salary">Average Salary (India): ${job[1]}</div>
+
+<div class="skills">Skills: ${job[2]}</div>
+
+<a class="apply"
+target="_blank"
+href="https://www.linkedin.com/jobs/search/?keywords=${job[0]}">
+Apply Jobs
+</a>
+
+`
+
+container.appendChild(card)
+
+})
+
+</script>
+
+</body>
+</html>

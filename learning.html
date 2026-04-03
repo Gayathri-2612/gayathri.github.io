@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Learning Resources</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+font-family:'Poppins',sans-serif;
+margin:0;
+background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+color:white;
+}
+
+/* NAVBAR */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 40px;
+background:rgba(255,255,255,0.1);
+backdrop-filter:blur(10px);
+}
+
+nav .logo{
+font-size:20px;
+font-weight:600;
+}
+
+nav ul{
+list-style:none;
+display:flex;
+gap:25px;
+}
+
+nav ul li a{
+text-decoration:none;
+color:white;
+font-weight:500;
+transition:0.3s;
+}
+
+nav ul li a:hover{
+color:#00eaff;
+}
+
+/* HEADER */
+
+header{
+text-align:center;
+padding:40px;
+}
+
+header h1{
+font-size:36px;
+margin-bottom:10px;
+}
+
+header p{
+color:#d1d5db;
+}
+
+/* GRID */
+
+.container{
+max-width:1200px;
+margin:auto;
+padding:20px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+margin-top:30px;
+}
+
+/* CARDS */
+
+.card{
+background:rgba(255,255,255,0.1);
+backdrop-filter:blur(15px);
+padding:25px;
+border-radius:15px;
+transition:0.3s;
+box-shadow:0 10px 25px rgba(0,0,0,0.3);
+}
+
+.card:hover{
+transform:translateY(-10px) scale(1.02);
+box-shadow:0 20px 40px rgba(0,0,0,0.5);
+}
+
+.card h3{
+margin-top:0;
+color:#00eaff;
+}
+
+.card p{
+font-size:14px;
+color:#e5e7eb;
+}
+
+/* BUTTON */
+
+.card a{
+display:inline-block;
+margin-top:10px;
+padding:10px 18px;
+background:#00eaff;
+color:black;
+border-radius:8px;
+text-decoration:none;
+font-size:14px;
+font-weight:600;
+transition:0.3s;
+}
+
+.card a:hover{
+background:#06b6d4;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:30px;
+margin-top:40px;
+background:rgba(255,255,255,0.1);
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+
+<div class="logo">Career Analyzer</div>
+
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="analyzer.html">Analyzer</a></li>
+<li><a href="dashboard.html">Dashboard</a></li>
+<li><a href="roadmap.html">Roadmap</a></li>
+<li><a href="learning.html">Learning</a></li>
+<li><a href="jobs.html">Jobs</a></li>
+<li><a href="about.html">About</a></li>
+</ul>
+
+</nav>
+
+
+<header>
+
+<h1>Learning Resources</h1>
+<p>Explore the best platforms to learn technology skills and advance your career.</p>
+
+</header>
+
+
+<div class="container">
+
+<div class="grid">
+
+<!-- CARD 1 -->
+<div class="card">
+<h3>freeCodeCamp</h3>
+<p>Full stack development courses with certifications.</p>
+<p><b>Scope:</b> Web Development</p>
+<p><b>Advantage:</b> Free certificates</p>
+<a href="https://www.freecodecamp.org" target="_blank">Start Learning</a>
+</div>
+
+<!-- CARD 2 -->
+<div class="card">
+<h3>W3Schools</h3>
+<p>Beginner friendly tutorials for web technologies.</p>
+<p><b>Scope:</b> HTML, CSS, JavaScript</p>
+<p><b>Advantage:</b> Interactive examples</p>
+<a href="https://www.w3schools.com" target="_blank">Start Learning</a>
+</div>
+
+<!-- CARD 3 -->
+<div class="card">
+<h3>GeeksforGeeks</h3>
+<p>Programming, data structures and interview preparation.</p>
+<p><b>Scope:</b> DSA & coding</p>
+<p><b>Advantage:</b> Interview focused</p>
+<a href="https://www.geeksforgeeks.org" target="_blank">Start Learning</a>
+</div>
+
+<!-- CARD 4 -->
+<div class="card">
+<h3>Coursera</h3>
+<p>Professional courses from top universities.</p>
+<p><b>Scope:</b> AI, Data Science</p>
+<p><b>Advantage:</b> University certificates</p>
+<a href="https://www.coursera.org" target="_blank">Start Learning</a>
+</div>
+
+<!-- CARD 5 -->
+<div class="card">
+<h3>Kaggle</h3>
+<p>Practice real-world data science problems.</p>
+<p><b>Scope:</b> Machine Learning</p>
+<p><b>Advantage:</b> Real datasets</p>
+<a href="https://www.kaggle.com" target="_blank">Start Learning</a>
+</div>
+
+<!-- CARD 6 -->
+<div class="card">
+<h3>HackerRank</h3>
+<p>Practice coding challenges and prepare for interviews.</p>
+<p><b>Scope:</b> Programming</p>
+<p><b>Advantage:</b> Coding tests</p>
+<a href="https://www.hackerrank.com" target="_blank">Start Learning</a>
+</div>
+
+<!-- CARD 7 -->
+<div class="card">
+<h3>LeetCode</h3>
+<p>Practice advanced coding interview problems.</p>
+<p><b>Scope:</b> DSA</p>
+<p><b>Advantage:</b> FAANG interview prep</p>
+<a href="https://leetcode.com" target="_blank">Start Learning</a>
+</div>
+
+<!-- CARD 8 -->
+<div class="card">
+<h3>Codecademy</h3>
+<p>Interactive programming courses.</p>
+<p><b>Scope:</b> Programming languages</p>
+<p><b>Advantage:</b> Hands-on coding</p>
+<a href="https://www.codecademy.com" target="_blank">Start Learning</a>
+</div>
+
+<!-- CARD 9 -->
+<div class="card">
+<h3>Udemy</h3>
+<p>Professional technology courses.</p>
+<p><b>Scope:</b> Multiple tech skills</p>
+<p><b>Advantage:</b> Affordable courses</p>
+<a href="https://www.udemy.com" target="_blank">Start Learning</a>
+</div>
+
+<!-- CARD 10 -->
+<div class="card">
+<h3>edX</h3>
+<p>Courses from Harvard, MIT and global universities.</p>
+<p><b>Scope:</b> AI & Software Engineering</p>
+<p><b>Advantage:</b> Verified certificates</p>
+<a href="https://www.edx.org" target="_blank">Start Learning</a>
+</div>
+
+<!-- CARD 11 -->
+<div class="card">
+<h3>MDN Web Docs</h3>
+<p>Official documentation for web technologies.</p>
+<p><b>Scope:</b> Web standards</p>
+<p><b>Advantage:</b> Trusted by developers</p>
+<a href="https://developer.mozilla.org" target="_blank">Start Learning</a>
+</div>
+
+<!-- CARD 12 -->
+<div class="card">
+<h3>Google Cloud Skills</h3>
+<p>Learn cloud computing technologies.</p>
+<p><b>Scope:</b> Cloud engineering</p>
+<p><b>Advantage:</b> Industry demand</p>
+<a href="https://cloud.google.com/training" target="_blank">Start Learning</a>
+</div>
+
+<!-- CARD 13 -->
+<div class="card">
+<h3>AWS Training</h3>
+<p>Learn Amazon Web Services cloud platform.</p>
+<p><b>Scope:</b> Cloud computing</p>
+<p><b>Advantage:</b> High demand skill</p>
+<a href="https://aws.amazon.com/training" target="_blank">Start Learning</a>
+</div>
+
+<!-- CARD 14 -->
+<div class="card">
+<h3>Microsoft Learn</h3>
+<p>Learn Microsoft technologies and Azure.</p>
+<p><b>Scope:</b> Cloud & development</p>
+<p><b>Advantage:</b> Free certifications</p>
+<a href="https://learn.microsoft.com" target="_blank">Start Learning</a>
+</div>
+
+<!-- CARD 15 -->
+<div class="card">
+<h3>DataCamp</h3>
+<p>Interactive data science training.</p>
+<p><b>Scope:</b> Data analysis</p>
+<p><b>Advantage:</b> Hands-on learning</p>
+<a href="https://www.datacamp.com" target="_blank">Start Learning</a>
+</div>
+
+</div>
+
+</div>
+
+<footer>
+
+Career Guidance & Skill Gap Analyzer • Learning Platform
+
+</footer>
+
+</body>
+</html>

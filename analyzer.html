@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Skill Gap Analyzer</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<nav>
+
+<h2>CareerAI</h2>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+<li><a href="analyzer.html">Analyzer</a></li>
+<li><a href="dashboard.html">Dashboard</a></li>
+<li><a href="roadmap.html">Roadmap</a></li>
+<li><a href="jobs.html">Jobs</a></li>
+<li><a href="learning.html">Learning</a></li>
+
+</ul>
+
+</nav>
+
+<div class="container">
+
+<h1>Skill Gap Analyzer</h1>
+
+<p>Enter your skills separated by comma</p>
+
+<input
+type="text"
+id="skills"
+placeholder="Example: html,css,javascript"
+/>
+
+<br><br>
+
+<label>Select Your Interested Job Role</label>
+
+<br><br>
+
+<select id="jobRole">
+
+<option>Web Developer</option>
+<option>Software Developer</option>
+<option>Data Scientist</option>
+<option>AI Engineer</option>
+<option>Cyber Security Analyst</option>
+<option>Cloud Engineer</option>
+<option>DevOps Engineer</option>
+<option>Mobile App Developer</option>
+<option>UI UX Designer</option>
+<option>Machine Learning Engineer</option>
+
+</select>
+
+<br><br>
+
+<button onclick="analyze()">Analyze Skills</button>
+
+</div>
+
+<script src="js/analyzer.js"></script>
+
+</body>
+</html>
